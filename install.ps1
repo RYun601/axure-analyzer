@@ -34,6 +34,7 @@ New-Item -ItemType Directory -Force -Path $Destination | Out-Null
 Copy-Item -LiteralPath (Join-Path $PackRoot "SKILL.md") -Destination (Join-Path $Destination "SKILL.md") -Force
 Copy-Item -LiteralPath (Join-Path $PackRoot "package.json") -Destination (Join-Path $Destination "package.json") -Force
 Copy-Item -LiteralPath (Join-Path $PackRoot "LICENSE") -Destination (Join-Path $Destination "LICENSE") -Force
+Copy-Item -LiteralPath (Join-Path $PackRoot "LICENSE-MIT-UPSTREAM") -Destination (Join-Path $Destination "LICENSE-MIT-UPSTREAM") -Force
 
 $SourceScripts = Join-Path $PackRoot "scripts"
 $DestScripts = Join-Path $Destination "scripts"

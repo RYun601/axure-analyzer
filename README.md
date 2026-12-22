@@ -124,4 +124,6 @@ analysis/axure/
 
 ## 许可证
 
-MIT。原项目版权归 NeroAyase，本 fork 的修改部分归本项目贡献者。本项目与 Axure Software Solutions 无关联。
+本项目采用 [MIT + NO CLAUDE License（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/main/LICENSE)：在 MIT 风格条款下授予使用、复制、修改、合并、发布、分发、再许可和销售等权利，但明确排除 Anthropic, PBC 及其关联方、代表其行事的人员，以及由其拥有、运营或控制的爬虫、训练/评估流水线、产品、服务和内部研究模型等（详见 [LICENSE](LICENSE)）。MITNC-1.0 属于 source-available 许可证，不是 OSI 定义的开源许可证。
+
+本项目 fork 自 [NeroAyase/axure-prototype-skill-pack](https://github.com/NeroAyase/axure-prototype-skill-pack)。上游原始代码仍按 MIT 许可分发，原始版权与许可声明保留在 [LICENSE-MIT-UPSTREAM](LICENSE-MIT-UPSTREAM)；本项目新增和修改的部分由本项目贡献者按 MITNC-1.0 授权。本项目与 Axure Software Solutions 无关联。
