@@ -65,7 +65,7 @@ DEST="$SKILLS_ROOT/axure-analyzer"
 mkdir -p "$DEST"
 rm -rf "$DEST/scripts" "$DEST/references"
 
-cp "$SCRIPT_DIR/SKILL.md" "$SCRIPT_DIR/package.json" "$SCRIPT_DIR/LICENSE" "$DEST/"
+cp "$SCRIPT_DIR/SKILL.md" "$SCRIPT_DIR/package.json" "$SCRIPT_DIR/LICENSE" "$SCRIPT_DIR/LICENSE-MIT-UPSTREAM" "$DEST/"
 cp -R "$SCRIPT_DIR/scripts" "$DEST/scripts"
 cp -R "$SCRIPT_DIR/references" "$DEST/references"
 
